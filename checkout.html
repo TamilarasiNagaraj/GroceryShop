@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>The Market Grocery</title>
+
+  <!-- Nunito Sans -->
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet"  href="style.css">
+  <link rel="stylesheet"  href="checkout.css">
+</head>
+
+<body>
+
+<header class="tm-header">
+
+  <!-- TOP -->
+  <div class="tm-top">
+
+    <!-- LOGO -->
+    <div class="tm-logo">
+      <img src="Images/f06d4fb4-1a3e-4229-b142-3185452f8a6a-removebg-preview 1.png" alt="The Market Grocery">
+    </div>
+
+    <!-- SEARCH -->
+    <div class="tm-search">
+      <input type="text" placeholder="Groceries">
+
+      <div class="tm-search-icon">
+        <!-- EXACT ICON -->
+        <svg xmlns="http://www.w3.org/2000/svg" width="45" height="45" fill="#fff" viewBox="0 0 24 24">
+          <circle cx="11" cy="11" r="7" stroke="#fff" stroke-width="2"/>
+          <line x1="16.2" y1="16.2" x2="21" y2="21"
+                stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </div>
+    </div>
+
+    <!-- REGISTER -->
+   <!-- HEADER ICONS -->
+<div class="tm-icons">
+
+  <!-- Profile -->
+  <div class="tm-profile">
+   <img src="Images/Frame 30485.png" alt="Profile" id="profilePic">
+    <div class="dropdown" id="dropdownMenu">
+          <div class="dropdown-header">My Accounts</div>
+          <a href="myprof.html">Personal Information</a>
+          <a href="#">My Order</a>
+          <a href="trackorder.html">Tracking order</a>
+          <a href="pwd.html">Password Manager</a>
+          <a href="logout.html">Logout</a>
+        </div>
+  </div>
+
+ <i class="fa-regular fa-heart" onclick="window.location.href='whishlist.html'"></i>
+
+  <!-- Cart -->
+  <i class="fa-solid fa-cart-shopping"  onclick="window.location.href='addtocart.html'"></i>
+
+  <!-- Notification -->
+  <i class="fa-regular fa-bell"></i>
+
+</div>
+
+  </div>
+
+  <!-- MENU -->
+  <nav class="tm-menu">
+    <a href="home.html" >Home</a>
+    <a href="shop.html">Shopping</a>
+    <a href="category.html" >Categories</a>
+    <a href="blog.html" >Blogs</a>
+    <a href="contact.html">Contact us</a>
+    <a href="about.html">About us</a>
+  </nav>
+
+</header>
+
+
+  <!-- Checkout Progress -->
+  <div class="checkout-wrapper">
+    <div class="checkout-steps">
+      <div class="step active">
+        <span class="dot"></span> Product card
+      </div>
+      <div class="step active">
+        <span class="dot"></span> Check out page
+      </div>
+      <div class="step">
+        <span class="dot"></span> Payment page
+      </div>
+    </div>
+  </div>
+
+<div class="checkout-page">
+
+  <!-- Billing Details -->
+  <div class="billing-card">
+    <h3>Billing Details</h3>
+
+    <div class="row">
+      <div class="field">
+        <label>First Name*</label>
+        <input type="text" placeholder="Ex.john">
+      </div>
+      <div class="field">
+        <label>Last Name*</label>
+        <input type="text" placeholder="Ex.Doe">
+      </div>
+    </div>
+
+    <div class="field">
+      <label>Country*</label>
+      <select>
+        <option>Select Country</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label>Street Address*</label>
+      <input type="text" placeholder="Enter Street Address">
+    </div>
+
+    <div class="field">
+      <label>City*</label>
+      <select>
+        <option>Select City</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label>State*</label>
+      <select>
+        <option>Select State</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label>Zip Code*</label>
+      <input type="text" placeholder="Select Zipcode">
+    </div>
+
+    <div class="field">
+      <label>Phone*</label>
+      <input type="text" placeholder="Enter Phone number">
+    </div>
+
+    <div class="field">
+      <label>E-Mail*</label>
+      <input type="email" placeholder="Enter E-mail Id">
+    </div>
+
+  <div class="delivery-section">
+  <p class="delivery-title">Delivery Address</p>
+
+  <div class="delivery-options">
+    <label class="pill-option">
+      <input type="radio" name="delivery">
+      <span></span>
+      Use a different billing address
+    </label>
+
+    <label class="pill-option active">
+      <input type="radio" name="delivery" checked>
+      <span></span>
+      Same as shipping address
+    </label>
+  </div>
+</div>
+  </div>
+
+  <!-- Order Summary -->
+  <div class="summary-box">
+    <h4>Order Summary</h4>
+
+    <div class="summary-line"><span>Items</span><span>3</span></div>
+    <div class="summary-line"><span>Subtotal</span><span>$348</span></div>
+    <div class="summary-line"><span>Shipping</span><span>Rs.00.0</span></div>
+    <div class="summary-line"><span>Taxes</span><span>Rs.00.0</span></div>
+    <div class="summary-line"><span>Coupon Discount</span><span>$100</span></div>
+
+    <hr>
+
+    <div class="summary-line total">
+      <span>Total</span>
+      <span>$248</span>
+    </div>
+
+    <button class="pay-btn" onclick="window.location.href='payment.html'">Proceed to Payment</button>
+  </div>
+
+</div>
+
+
+
+<!--Footer-->
+<footer class="footer">
+
+  <div class="footer-top">
+
+    <!-- LEFT -->
+    <div class="footer-left">
+      <img src="Images/1eac1217-55f9-47c9-b7c1-fb018280bd68 1.png" class="footer-person" alt="person">
+
+      <div class="footer-brand">
+        <img src="Images/flo.png" alt="The Market">
+        <p>Follow Us On :</p>
+
+        <div class="footer-social">
+          <img src="Images/fb.png" alt="facebook">
+          <img src="Images/ins.png" alt="instagram">
+          <img src="Images/whats.png" alt="whatsapp">
+        </div>
+      </div>
+    </div>
+
+    <!-- COMPANY -->
+    <div class="footer-col">
+      <h4>company</h4>
+      <p>About us</p>
+      <p>Blog</p>
+      <p>Contact us</p>
+      <p>Career</p>
+    </div>
+
+    <!-- CUSTOMER SERVICE -->
+    <div class="footer-col">
+      <h4>Customer service</h4>
+      <p>My Account</p>
+      <p>Track your order</p>
+      <p>Return</p>
+      <p>FAQ</p>
+    </div>
+
+    <!-- INFORMATION -->
+    <div class="footer-col">
+      <h4>Our information</h4>
+      <p>Privacy</p>
+      <p>User Terms&Conditions</p>
+      <p>Return Policy</p>
+    </div>
+
+    <!-- CONTACT -->
+    <div class="footer-col">
+      <h4>Contact info</h4>
+      <p>123-456-789</p>
+      <p>example@gmail.com</p>
+      <p>72,north street</p>
+      <p>Mumbai-001</p>
+    </div>
+ 
+  </div>
+ <div class="footer-bottom">
+    <p>© 2025 My market. All rights reserved.</p>
+    <p>Terms & Conditions | Privacy Policy</p>
+  </div>
+  <!-- BOTTOM -->
+
+
+</footer>
+<!-- Order Updates Popup -->
+<div class="order-popup" id="orderPopup">
+  <span class="popup-close" id="closePopup">&times;</span>
+
+  <h4>Order Updates</h4>
+  <ul>
+    <li>"Your order has been placed successfully! We'll notify you once it’s out for delivery."</li>
+    <li>"Good news! Your groceries are on the way. Track your delivery in real time."</li>
+    <li>"Your order has been delivered. Thank you for shopping with us!"</li>
+  </ul>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
+
+

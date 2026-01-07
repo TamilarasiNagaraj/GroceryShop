@@ -1,0 +1,116 @@
+/* Product Description Section */
+.product-desc-section {
+    padding: 80px 8%;
+    background: #fff;
+}
+
+.product-desc-container {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+/* Left Card */
+.product-card {
+    width: 45%;
+    background: #eaf7a4;
+   
+    overflow: hidden;
+}
+
+.product-img-large {
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+}
+
+.product-img-large img {
+    max-width: 260px;
+}
+.featured-grid{
+    margin: 20px;
+}
+/* Footer */
+.product-card-footer {
+    background: #4caf50;
+    color: #000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+}
+
+.product-card-footer h4 {
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.price {
+    font-weight: 600;
+}
+
+.offer {
+    font-size: 16px;
+}
+
+.stars {
+    color: gold;
+    font-size: 18px;
+}
+
+/* Right Description */
+.product-desc {
+    width: 55%;
+}
+
+.product-desc h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.product-desc h4 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.product-desc p {
+    color: #444;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+/* Buttons */
+.action-buttons {
+    margin-top: 25px;
+}
+
+.btn-checkout {
+    background: #4caf50;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-right: 15px;
+}
+
+.btn-add {
+    background: #fff;
+    border: 1px solid #ccc;
+    padding: 12px 30px;
+    border-radius: 6px;
+    color: orange;
+    cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .product-desc-container {
+        flex-direction: column;
+    }
+
+    .product-card,
+    .product-desc {
+        width: 100%;
+    }
+}

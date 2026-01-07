@@ -1,0 +1,82 @@
+.track-wrapper {
+  width: 80%;
+  margin: auto;
+}
+
+.title {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.status-text {
+  font-size: 12px;
+  margin-top: 20px;
+}
+
+.order-id {
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+/* Tracker */
+.tracker-box {
+  background: #4CAF50;
+  padding: 25px 20px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 35px;
+}
+
+.tracker-step {
+  text-align: center;
+  color: #eaffea;
+  font-size: 12px;
+  position: relative;
+  flex: 1;
+}
+
+.tracker-step::after {
+  content: "";
+  position: absolute;
+  top: 22px;
+  right: -50%;
+  width: 100%;
+  height: 2px;
+  background: #c8f7c8;
+}
+
+.tracker-step:last-child::after {
+  display: none;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  background: #fff;
+  border-radius: 50%;
+  margin: 0 auto 5px;
+}
+
+.tracker-step.active .dot {
+  background: #ffe600;
+}
+
+/* Order List */
+.order-list {
+  margin-top: 20px;
+}
+
+.order-item {
+  display: grid;
+  grid-template-columns: 70px 1fr 160px 80px;
+  align-items: center;
+  border: 1px solid #999;
+  padding: 12px;
+  margin-bottom: 15px;
+  background: #fff;
+}
+
+.order-item img {
+  width: 55px;
+}

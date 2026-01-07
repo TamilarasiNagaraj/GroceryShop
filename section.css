@@ -1,0 +1,71 @@
+.filter-sidebar {
+  width: 260px;
+  height: 1000px;
+  background: #4CAF50; /* green background */
+  padding: 20px;
+  border-radius: 10px;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 0 10px rgba(0,0,0,0.15);
+}
+
+.filter-sidebar h4 {
+  margin-bottom: 20px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.filter-section {
+  margin-bottom: 25px;
+}
+
+.filter-section h5 {
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.filter-section label {
+  display: block;
+  font-size: 13px;
+  margin-bottom: 6px;
+  cursor: pointer;
+}
+
+.filter-section input {
+  margin-right: 8px;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 10px;
+  background: #ffffff;
+  color: #4CAF50;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.submit-btn:hover {
+  background: #e8e8e8;
+}
+
+/* Layout */
+.shop-layout {
+  display: flex;
+  padding: 30px 60px;
+  gap: 30px;
+   margin-left: 0px;
+}
+
+
+
+.shop-content {
+  flex: 1;
+}
+
+.page-title {
+  text-align: center;
+  margin-bottom: 30px;
+}
+

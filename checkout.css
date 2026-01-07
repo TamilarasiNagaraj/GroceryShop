@@ -1,0 +1,186 @@
+/* Center wrapper */
+.checkout-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+/* Green bar */
+.checkout-steps {
+  background: #4CAF50;
+  width: 65%;
+  padding: 14px 0;
+  display: flex;
+  justify-content: space-evenly;
+  border-radius: 10px;
+}
+
+/* Step item */
+.step {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #e9ffe9;
+  font-size: 14px;
+}
+
+/* Active dot */
+.step .dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #fff;
+}
+
+/* Inactive step */
+.step:not(.active) {
+  opacity: 0.7;
+}
+.checkout-page {
+  display: flex;
+  gap: 50px;
+  width: 85%;
+  margin: 40px auto;
+  font-family: Arial, sans-serif;
+}
+
+/* Billing Card */
+.billing-card {
+  background: #4CAF50;
+  padding: 30px;
+  border-radius: 18px;
+  width: 55%;
+  color: #000;
+}
+
+.billing-card h3 {
+  margin-bottom: 20px;
+}
+
+.row {
+  display: flex;
+  gap: 20px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+  width: 100%;
+}
+
+.field label {
+  font-size: 12px;
+  margin-bottom: 5px;
+}
+
+.field input,
+.field select {
+  padding: 8px 10px;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+  font-size: 13px;
+}
+
+.address-options {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  font-size: 12px;
+  
+}
+.delivery-section {
+  margin-top: 25px;
+}
+
+.delivery-title {
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.delivery-options {
+  display: flex;
+  gap: 15px;
+}
+
+/* Pill container */
+.pill-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #fff;
+  border-radius: 25px;
+  padding: 8px 14px;
+  font-size: 12px;
+  cursor: pointer;
+  border: 1px solid #ddd;
+}
+
+/* Hide default radio */
+.pill-option input {
+  display: none;
+}
+
+/* Custom circle */
+.pill-option span {
+  width: 12px;
+  height: 12px;
+  border: 2px solid #555;
+  border-radius: 50%;
+  position: relative;
+}
+
+/* Selected dot */
+.pill-option input:checked + span::after {
+  content: "";
+  width: 6px;
+  height: 6px;
+  background: #000;
+  border-radius: 50%;
+  position: absolute;
+  top: 3px;
+  left: 3px;
+}
+
+/* Active pill */
+.pill-option.active {
+  border-color: #000;
+}
+
+/* Summary Box */
+.summary-box {
+  width: 260px;
+  border: 1px solid #999;
+  padding: 15px;
+  border-radius: 6px;
+  background: #fff;
+  height: fit-content;
+}
+
+.summary-box h4 {
+  margin-bottom: 15px;
+}
+
+.summary-line {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  margin-bottom: 6px;
+}
+
+.summary-line.total {
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.pay-btn {
+  margin-top: 15px;
+  width: 100%;
+  padding: 8px;
+  background: #000;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}

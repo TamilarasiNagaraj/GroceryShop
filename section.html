@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>The Market Grocery</title>
+
+  <!-- Nunito Sans -->
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet"  href="style.css">
+
+    <link rel="stylesheet"  href="section.css">
+</head>
+
+<body>
+
+<header class="tm-header">
+
+  <!-- TOP -->
+  <div class="tm-top">
+
+    <!-- LOGO -->
+    <div class="tm-logo">
+      <img src="Images/f06d4fb4-1a3e-4229-b142-3185452f8a6a-removebg-preview 1.png" alt="The Market Grocery">
+    </div>
+
+    <!-- SEARCH -->
+    <div class="tm-search">
+      <input type="text" placeholder="Groceries">
+
+      <div class="tm-search-icon">
+        <!-- EXACT ICON -->
+        <svg xmlns="http://www.w3.org/2000/svg" width="45" height="45" fill="#fff" viewBox="0 0 24 24">
+          <circle cx="11" cy="11" r="7" stroke="#fff" stroke-width="2"/>
+          <line x1="16.2" y1="16.2" x2="21" y2="21"
+                stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </div>
+    </div>
+
+    <!-- REGISTER -->
+   <!-- HEADER ICONS -->
+<div class="tm-icons">
+
+  <!-- Profile -->
+  <div class="tm-profile">
+    <img src="Images/Frame 30485.png" alt="Profile" id="profilePic">
+    <div class="dropdown" id="dropdownMenu">
+          <div class="dropdown-header">My Accounts</div>
+          <a href="myprof.html">Personal Information</a>
+          <a href="#">My Order</a>
+          <a href="trackorder.html">Tracking order</a>
+          <a href="pwd.html">Password Manager</a>
+          <a href="logout.html">Logout</a>
+        </div>
+  </div>
+
+  <!-- Wishlist -->
+<i class="fa-regular fa-heart" onclick="window.location.href='whishlist.html'"></i>
+
+  <!-- Cart -->
+  <i class="fa-solid fa-cart-shopping"  onclick="window.location.href='addtocart.html'"></i>
+
+  <!-- Notification -->
+  <i class="fa-regular fa-bell"></i>
+
+</div>
+
+  </div>
+
+  <!-- MENU -->
+  <nav class="tm-menu">
+    <a href="home.html" >Home</a>
+    <a href="shop.html">Shopping</a>
+    <a href="category.html" >Categories</a>
+    <a href="blog.html">Blogs</a>
+    <a href="contact.html">Contact us</a>
+    <a href="about.html">About us</a>
+  </nav>
+
+</header>
+<h3 class="page-title">Grocery Section</h3>
+<!-- ================= LAYOUT ================= -->
+<section class="shop-layout">
+
+  <!-- LEFT SIDEBAR -->
+  <aside class="filter-sidebar">
+  
+
+  <div class="filter-section">
+    <h5>Types of products</h5>
+    <br>
+<br>
+    <label><input type="checkbox"> Groceries</label>
+    <label><input type="checkbox"> Fresh Fruits</label>
+    <label><input type="checkbox"> Milk & Egg</label>
+    <label><input type="checkbox"> Bakery</label>
+    <label><input type="checkbox"> Vegetables</label>
+    <label><input type="checkbox"> Dry Fruits</label>
+  </div>
+<br>
+<br>
+  <div class="filter-section">
+    <h5>Special offer</h5>
+    <label><input type="checkbox"> Discount</label>
+    <label><input type="checkbox"> Last minute-deals</label>
+    <label><input type="checkbox"> All-inclusive</label>
+  </div>
+<br>
+<br>
+  <div class="filter-section">
+    <h5>Prices Section</h5>
+    <label><input type="radio" name="price"> Low to High</label>
+    <label><input type="radio" name="price"> High to Low</label>
+    <label><input type="radio" name="price"> 2500 & Below</label>
+  </div>
+<br>
+<br>
+  <div class="filter-section">
+    <h5>Ratings</h5>
+    <label><input type="checkbox"> 5 star ★★★★★</label>
+    <label><input type="checkbox"> 4 star & Above</label>
+  </div>
+<br>
+<br>
+  <button class="submit-btn">Submit</button>
+</aside>
+  <!-- RIGHT CONTENT -->
+  <main class="shop-content">
+    
+<div class="featured-grid">
+
+  <!-- Product 1 -->
+  <div class="product-card">
+    <div class="product-img">
+      <span class="discount">20%<br>off</span>
+      <span class="wishlist">♡</span>
+      <img src="Images/bhgu.png" alt="Ashirvaad Atta">
+    </div>
+
+    <div class="product-info">
+      <div class="product-top">
+        <span class="category">Grocery</span>
+        <span class="rating">⭐ 4.5</span>
+      </div>
+
+      <h4>Ashirvaad Atta</h4>
+      <p class="weight">1kg</p>
+
+      <div class="product-bottom">
+        <span class="price">$200</span>
+        <button class="add-btn">
+          Add <i class="fa-solid fa-cart-shopping red-cart"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Product 2 -->
+  <div class="product-card">
+    <div class="product-img">
+      <span class="discount">20%<br>off</span>
+      <span class="wishlist">♡</span>
+      <img src="Images/Nutraj-Flax-Seeds.png" alt="Almond">
+    </div>
+
+    <div class="product-info">
+      <div class="product-top">
+        <span class="category">Grocery</span>
+        <span class="rating">⭐ 4.5</span>
+      </div>
+
+      <h4>Almond</h4>
+      <p class="weight">750g</p>
+
+      <div class="product-bottom">
+        <span class="price">$134</span>
+        <button class="add-btn">
+          Add <i class="fa-solid fa-cart-shopping red-cart"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Product 3 -->
+  <div class="product-card">
+    <div class="product-img">
+      <span class="discount">20%<br>off</span>
+      <span class="wishlist">♡</span>
+      <img src="Images/Parrys-White-Label-Sugar.png" alt="Sugar">
+    </div>
+
+    <div class="product-info">
+      <div class="product-top">
+        <span class="category">Grocery</span>
+        <span class="rating">⭐ 4.5</span>
+      </div>
+
+      <h4>Sugar</h4>
+      <p class="weight">1kg</p>
+
+      <div class="product-bottom">
+        <span class="price">$50</span>
+        <button class="add-btn">
+          Add <i class="fa-solid fa-cart-shopping red-cart"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+  
+
+    <br>
+    
+    <div class="featured-grid">
+
+  <!-- Product 1 -->
+  <div class="product-card">
+    <div class="product-img">
+      <span class="discount">20%<br>off</span>
+      <span class="wishlist">♡</span>
+      <img src="Images/Borges-Extra-Light-Olive-Oil.png" alt="Olive Oil">
+    </div>
+
+    <div class="product-info">
+      <div class="product-top">
+        <span class="category">Grocery</span>
+        <span class="rating">⭐ 4.5</span>
+      </div>
+
+      <h4>Olive Oil</h4>
+      <p class="weight">500g</p>
+
+      <div class="product-bottom">
+        <span class="price">$450</span>
+        <button class="add-btn">
+          Add <i class="fa-solid fa-cart-shopping red-cart"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Product 2 -->
+  <div class="product-card">
+    <div class="product-img">
+      <span class="discount">20%<br>off</span>
+      <span class="wishlist">♡</span>
+      <img src="Images/Bhagyalakshmi-Ragi-Flour.png" alt="Ragi Flour">
+    </div>
+
+    <div class="product-info">
+      <div class="product-top">
+        <span class="category">Grocery</span>
+        <span class="rating">⭐ 4.5</span>
+      </div>
+
+      <h4>Ragi Flour</h4>
+      <p class="weight">750g</p>
+
+      <div class="product-bottom">
+        <span class="price">$234</span>
+        <button class="add-btn">
+          Add <i class="fa-solid fa-cart-shopping red-cart"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Product 3 -->
+  <div class="product-card">
+    <div class="product-img">
+      <span class="discount">20%<br>off</span>
+      <span class="wishlist">♡</span>
+      <img src="Images/Gold-Winner-Refined-Sunflower-Oil-Jar.png" alt="Gold Winner Oil">
+    </div>
+
+    <div class="product-info">
+      <div class="product-top">
+        <span class="category">Grocery</span>
+        <span class="rating">⭐ 4.5</span>
+      </div>
+
+      <h4>Gold Winner</h4>
+      <p class="weight">750g</p>
+
+      <div class="product-bottom">
+        <span class="price">$114</span>
+        <button class="add-btn">
+          Add <i class="fa-solid fa-cart-shopping red-cart"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+
+
+
+ <br>
+      <div class="featured-grid">
+
+  <!-- Product 1 -->
+  <div class="product-card">
+    <div class="product-img">
+      <span class="discount">20%<br>off</span>
+      <span class="wishlist">♡</span>
+      <img src="Images/Farmley-Premium-Omani-Fard-Dates.png" alt="Dates">
+    </div>
+
+    <div class="product-info">
+      <div class="product-top">
+        <span class="category">Grocery</span>
+        <span class="rating">⭐ 4.5</span>
+      </div>
+
+      <h4>Dates</h4>
+      <p class="weight">750g</p>
+
+      <div class="product-bottom">
+        <span class="price">$114</span>
+        <button class="add-btn">
+          Add <i class="fa-solid fa-cart-shopping red-cart"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Product 2 -->
+  <div class="product-card">
+    <div class="product-img">
+      <span class="discount">20%<br>off</span>
+      <span class="wishlist">♡</span>
+      <img src="Images/Double-Horse-Puttupodi-White.png" alt="Rice flour">
+    </div>
+
+    <div class="product-info">
+      <div class="product-top">
+        <span class="category">Grocery</span>
+        <span class="rating">⭐ 4.5</span>
+      </div>
+
+      <h4>Rice flour</h4>
+      <p class="weight">500g</p>
+
+      <div class="product-bottom">
+        <span class="price">$332</span>
+        <button class="add-btn">
+          Add <i class="fa-solid fa-cart-shopping red-cart"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Product 3 -->
+  <div class="product-card">
+    <div class="product-img">
+      <span class="discount">20%<br>off</span>
+      <span class="wishlist">♡</span>
+      <img src="Images/Anveshan-A2-Desi-Cow-Ghee.png" alt="Ghee">
+    </div>
+
+    <div class="product-info">
+      <div class="product-top">
+        <span class="category">Grocery</span>
+        <span class="rating">⭐ 4.5</span>
+      </div>
+
+      <h4>Ghee</h4>
+      <p class="weight">1kg</p>
+
+      <div class="product-bottom">
+        <span class="price">$144</span>
+        <button class="add-btn">
+          Add <i class="fa-solid fa-cart-shopping red-cart"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+
+  </main>
+
+</section>
+
+
+
+
+<!--Footer-->
+<footer class="footer">
+
+  <div class="footer-top">
+
+    <!-- LEFT -->
+    <div class="footer-left">
+      <img src="Images/1eac1217-55f9-47c9-b7c1-fb018280bd68 1.png" class="footer-person" alt="person">
+
+      <div class="footer-brand">
+        <img src="Images/flo.png" alt="The Market">
+        <p>Follow Us On :</p>
+
+        <div class="footer-social">
+          <img src="Images/fb.png" alt="facebook">
+          <img src="Images/ins.png" alt="instagram">
+          <img src="Images/whats.png" alt="whatsapp">
+        </div>
+      </div>
+    </div>
+
+    <!-- COMPANY -->
+    <div class="footer-col">
+      <h4>company</h4>
+      <p>About us</p>
+      <p>Blog</p>
+      <p>Contact us</p>
+      <p>Career</p>
+    </div>
+
+    <!-- CUSTOMER SERVICE -->
+    <div class="footer-col">
+      <h4>Customer service</h4>
+      <p>My Account</p>
+      <p>Track your order</p>
+      <p>Return</p>
+      <p>FAQ</p>
+    </div>
+
+    <!-- INFORMATION -->
+    <div class="footer-col">
+      <h4>Our information</h4>
+      <p>Privacy</p>
+      <p>User Terms&Conditions</p>
+      <p>Return Policy</p>
+    </div>
+
+    <!-- CONTACT -->
+    <div class="footer-col">
+      <h4>Contact info</h4>
+      <p>123-456-789</p>
+      <p>example@gmail.com</p>
+      <p>72,north street</p>
+      <p>Mumbai-001</p>
+    </div>
+ 
+  </div>
+ <div class="footer-bottom">
+    <p>© 2025 My market. All rights reserved.</p>
+    <p>Terms & Conditions | Privacy Policy</p>
+  </div>
+  <!-- BOTTOM -->
+
+
+</footer>
+<!-- Order Updates Popup -->
+<div class="order-popup" id="orderPopup">
+  <span class="popup-close" id="closePopup">&times;</span>
+
+  <h4>Order Updates</h4>
+  <ul>
+    <li>"Your order has been placed successfully! We'll notify you once it’s out for delivery."</li>
+    <li>"Good news! Your groceries are on the way. Track your delivery in real time."</li>
+    <li>"Your order has been delivered. Thank you for shopping with us!"</li>
+  </ul>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

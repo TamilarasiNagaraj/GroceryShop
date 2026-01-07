@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>The Market Grocery</title>
+
+  <!-- Nunito Sans -->
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet"  href="style.css">
+  <link rel="stylesheet"  href="whishlist.css">
+</head>
+
+<body>
+
+<header class="tm-header">
+
+  <!-- TOP -->
+  <div class="tm-top">
+
+    <!-- LOGO -->
+    <div class="tm-logo">
+      <img src="Images/f06d4fb4-1a3e-4229-b142-3185452f8a6a-removebg-preview 1.png" alt="The Market Grocery">
+    </div>
+
+    <!-- SEARCH -->
+    <div class="tm-search">
+      <input type="text" placeholder="Groceries">
+
+      <div class="tm-search-icon">
+        <!-- EXACT ICON -->
+        <svg xmlns="http://www.w3.org/2000/svg" width="45" height="45" fill="#fff" viewBox="0 0 24 24">
+          <circle cx="11" cy="11" r="7" stroke="#fff" stroke-width="2"/>
+          <line x1="16.2" y1="16.2" x2="21" y2="21"
+                stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </div>
+    </div>
+
+    <!-- REGISTER -->
+   <!-- HEADER ICONS -->
+<div class="tm-icons">
+
+  <!-- Profile -->
+  <div class="tm-profile">
+    <img src="Images/Frame 30485.png" alt="Profile" id="profilePic">
+    <div class="dropdown" id="dropdownMenu">
+          <div class="dropdown-header">My Accounts</div>
+          <a href="myprof.html">Personal Information</a>
+          <a href="#">My Order</a>
+          <a href="trackorder.html">Tracking order</a>
+          <a href="pwd.html">Password Manager</a>
+          <a href="logout.html">Logout</a>
+        </div>
+  </div>
+
+ <i class="fa-regular fa-heart" onclick="window.location.href='whishlist.html'"></i>
+
+  <!-- Cart -->
+  <i class="fa-solid fa-cart-shopping"  onclick="window.location.href='addtocart.html'"></i>
+
+  <!-- Notification -->
+  <i class="fa-regular fa-bell"></i>
+
+</div>
+
+  </div>
+
+  <!-- MENU -->
+  <nav class="tm-menu">
+    <a href="home.html" >Home</a>
+    <a href="shop.html">Shopping</a>
+    <a href="category.html">Categories</a>
+    <a href="blog.html">Blogs</a>
+    <a href="contact.html">Contact us</a>
+    <a href="about.html">About us</a>
+  </nav>
+
+</header>
+
+<section class="wishlist-section">
+    <h2 class="wishlist-title">Whislist Section</h2>
+
+    <div class="wishlist-table">
+
+        <!-- Table Header -->
+        <div class="wishlist-header">
+            <span>Product</span>
+            <span>Names</span>
+            <span>Price</span>
+            <span>Date Added</span>
+            <span>Stock Status</span>
+            <span></span>
+        </div>
+
+        <!-- Row 1 -->
+        <div class="wishlist-row">
+            <div class="product-img">
+                <img src="Images/bhgu.png" alt="Ashirvaad Attaas">
+            </div>
+            <div>Ashirvaad Attaas</div>
+            <div class="price">$200</div>
+            <div>22 July 2025</div>
+            <div class="instock">InStock</div>
+            <button class="btn-cart">Add to Cart</button>
+        </div>
+
+        <!-- Row 2 -->
+        <div class="wishlist-row">
+            <div class="product-img">
+                <img src="Images/banana.png" alt="Fresh Banana">
+            </div>
+            <div>Fresh Bananana</div>
+            <div class="price">$14</div>
+            <div>22 July 2025</div>
+            <div class="instock">InStock</div>
+            <button class="btn-cart">Add to Cart</button>
+        </div>
+
+        <!-- Row 3 -->
+        <div class="wishlist-row">
+            <div class="product-img">
+                <img src="Images/cabbage.png" alt="Cabbage">
+            </div>
+            <div>Cabbage</div>
+            <div class="price">$134</div>
+            <div>22 July 2025</div>
+            <div class="instock">InStock</div>
+            <button class="btn-cart">Add to Cart</button>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <div class="wishlist-footer">
+        <div class="wishlist-link">
+            <label>Wishlist link</label>
+            <input type="text" value="http://example.com">
+            <button class="btn-copy">Copy link</button>
+        </div>
+
+        <div class="wishlist-actions">
+            <a href="#" class="clear">clear Wishlist</a>
+            <button class="btn-cart">Add to Cart</button>
+        </div>
+    </div>
+</section>
+
+
+<!--Footer-->
+<footer class="footer">
+
+  <div class="footer-top">
+
+    <!-- LEFT -->
+    <div class="footer-left">
+      <img src="Images/1eac1217-55f9-47c9-b7c1-fb018280bd68 1.png" class="footer-person" alt="person">
+
+      <div class="footer-brand">
+        <img src="Images/flo.png" alt="The Market">
+        <p>Follow Us On :</p>
+
+        <div class="footer-social">
+          <img src="Images/fb.png" alt="facebook">
+          <img src="Images/ins.png" alt="instagram">
+          <img src="Images/whats.png" alt="whatsapp">
+        </div>
+      </div>
+    </div>
+
+    <!-- COMPANY -->
+    <div class="footer-col">
+      <h4>company</h4>
+      <p>About us</p>
+      <p>Blog</p>
+      <p>Contact us</p>
+      <p>Career</p>
+    </div>
+
+    <!-- CUSTOMER SERVICE -->
+    <div class="footer-col">
+      <h4>Customer service</h4>
+      <p>My Account</p>
+      <p>Track your order</p>
+      <p>Return</p>
+      <p>FAQ</p>
+    </div>
+
+    <!-- INFORMATION -->
+    <div class="footer-col">
+      <h4>Our information</h4>
+      <p>Privacy</p>
+      <p>User Terms&Conditions</p>
+      <p>Return Policy</p>
+    </div>
+
+    <!-- CONTACT -->
+    <div class="footer-col">
+      <h4>Contact info</h4>
+      <p>123-456-789</p>
+      <p>example@gmail.com</p>
+      <p>72,north street</p>
+      <p>Mumbai-001</p>
+    </div>
+ 
+  </div>
+ <div class="footer-bottom">
+    <p>© 2025 My market. All rights reserved.</p>
+    <p>Terms & Conditions | Privacy Policy</p>
+  </div>
+  <!-- BOTTOM -->
+
+
+</footer>
+<!-- Order Updates Popup -->
+<div class="order-popup" id="orderPopup">
+  <span class="popup-close" id="closePopup">&times;</span>
+
+  <h4>Order Updates</h4>
+  <ul>
+    <li>"Your order has been placed successfully! We'll notify you once it’s out for delivery."</li>
+    <li>"Good news! Your groceries are on the way. Track your delivery in real time."</li>
+    <li>"Your order has been delivered. Thank you for shopping with us!"</li>
+  </ul>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
